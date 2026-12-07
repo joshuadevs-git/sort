@@ -285,10 +285,7 @@ export default function Home() {
               </div>
             )}
 
-            <div className="ai-note">
-              <div className="ai-note-icon"><Sparkles size={15} /></div>
-              <div><strong>How AI helped</strong><p>AI helped turn the request into this small, focused tool, and assisted with building its editable form, state-sorting logic, and CSV export. It also helped shape the validation and responsive layout. The sample businesses are examples only—replace them with your own list. No business data is sent to an AI service; grouping happens right here in your browser.</p></div>
-            </div>
+            
           </div>
         </section>
 
