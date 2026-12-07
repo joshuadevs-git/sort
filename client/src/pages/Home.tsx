@@ -1,5 +1,4 @@
 import { useMemo, useState } from "react";
-import "./statecount.css";
 import {
   ArrowDownToLine,
   Check,
@@ -9,7 +8,6 @@ import {
   RotateCcw,
   Sparkles,
 } from "lucide-react";
-
 
 type Business = {
   name: string;
